@@ -11,9 +11,7 @@ const Deposit = () => {
     const [success, setSuccess] = useState(false);
 
     const coins = [
-        { id: 'BTC', name: 'Bitcoin', address: 'bc1q8uq6kegq0sul6udd6n3tnmcwfs0jmuv7nlul4u', qr: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=bc1q8uq6kegq0sul6udd6n3tnmcwfs0jmuv7nlul4u' },
-        { id: 'ETH', name: 'Ethereum', address: '0x322c95Cfd6D51401b3de58C82fc4b593882BdF08', qr: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=0x322c95Cfd6D51401b3de58C82fc4b593882BdF08' },
-        { id: 'USDT', name: 'USDT (TRC20)', address: 'TZAnnimj8MbEotndd3PU3mRXuaMRh4j2on', qr: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=TZAnnimj8MbEotndd3PU3mRXuaMRh4j2on' },
+        { id: 'BTC', name: 'Bitcoin', address: 'bc1qk446gyhgk0a2wwj2tesy940qurwvlnve2hhq5d', qr: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=bc1qk446gyhgk0a2wwj2tesy940qurwvlnve2hhq5d' },
     ];
 
     const currentCoin = coins.find(c => c.id === selectedCoin)!;
